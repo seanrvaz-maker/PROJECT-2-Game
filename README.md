@@ -1,25 +1,29 @@
 # Ultimate Team Hub
 
 ## Project Description
-Ultimate Team Hub is a single-page responsive interface inspired by soccer video game menus. The page allows users to explore game modes, featured player roles, and information about building an Ultimate Team squad.
+
+Ultimate Team Hub is a single-page responsive interface inspired by soccer video game menus. I created an interface where users can explore different game modes, view featured player roles, and learn the basic process of building an Ultimate Team squad.
 
 ## Intended User or Player
-The interface is designed for soccer fans and players who enjoy soccer video games and team-building game modes.
+
+This interface is designed for soccer fans and people who enjoy soccer video games and team-building game modes.
 
 ## User / Player Goal
-Users should be able to understand the Ultimate Team concept, explore different game modes, learn about player roles, and understand the basic process of building and improving a squad.
+
+The goal is for users to easily explore different game modes, understand player roles, and learn how an Ultimate Team experience works.
 
 ## Inspiration Interfaces
-The interface was inspired by modern soccer video game menus. I used card-based layouts, large headings, clear navigation, and strong call-to-action buttons as inspiration.
+
+My main inspiration was the EA Sports FC Ultimate Team interface. I liked its use of cards, large headings, organized menus, and clear navigation. I used those ideas as inspiration while creating a simpler interface for this project.
 
 ## Design Choices
 
-- Layout: Grid and flexbox are used to organize content.
-- Color: A dark background with bright accent colors creates a sports-game appearance.
-- Typography: Large headings establish hierarchy while simple body text improves readability.
-- Visual hierarchy: Headings, cards, spacing, and the Play Now button guide the user through the interface.
-- Feedback states: Navigation links, cards, and buttons visually change when hovered.
-- Responsive design: Multi-column layouts change to single-column layouts on smaller screens.
+- Layout: I used grid and flexbox to organize the navigation, hero section, game modes, and player cards.
+- Color: I used a dark background with a bright green accent to create a modern sports video game appearance.
+- Typography: Large headings create visual hierarchy, while simpler text keeps the information readable.
+- Visual hierarchy: The large hero heading and Play Now button introduce the main goal before users explore the other sections.
+- Feedback states: Navigation links, buttons, and cards change visually when users hover over them.
+- Responsive design: The multi-column sections change to single-column layouts on smaller screens.
 
 ## Technologies Used
 
@@ -29,10 +33,10 @@ The interface was inspired by modern soccer video game menus. I used card-based 
 
 ## Credits
 
-Soccer game interfaces were used as visual inspiration.
+EA Sports FC Ultimate Team was used as visual inspiration for this student project.
 
-Add the source of the stadium image here.
+Stadium image: ADD YOUR IMAGE SOURCE HERE.
 
 ## Future Improvements
 
-With more time, I would add JavaScript interactions, player statistics, more game modes, animations, and additional squad-building features.
+With more time, I would add JavaScript interactions, more detailed player cards, additional game modes, animations, and more customization options.
