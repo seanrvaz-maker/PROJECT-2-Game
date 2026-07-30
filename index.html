@@ -3,97 +3,204 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EA FC 26 Ultimate Team Hub</title>
+
+    <title>Ultimate Team Hub</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header>
-    <h1>EA FC 26 Ultimate Team Hub</h1>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">UT HUB</h1>
 
-    <nav>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#modes">Modes</a></li>
-            <li><a href="#news">News</a></li>
-            <li><a href="#players">Players</a></li>
-        </ul>
-    </nav>
-</header>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#modes">Modes</a></li>
+                <li><a href="#players">Players</a></li>
+                <li><a href="#how-to-play">How to Play</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<section id="home" class="hero">
-    <h2>Welcome to Ultimate Team</h2>
+    <main>
 
-    <p>
-        Build your dream squad, complete objectives, and compete online.
-    </p>
+        <section id="home" class="hero">
 
-    <button id="playButton">Play Now</button>
-</section>
+            <div class="hero-text">
+                <p class="eyebrow">BUILD. COMPETE. WIN.</p>
 
-<section id="modes">
-    <h2>Game Modes</h2>
+                <h2>Build Your Ultimate Team</h2>
 
-    <div class="cards">
+                <p>
+                    Create your squad, choose a game mode, and compete
+                    to build the strongest team possible.
+                </p>
 
-        <div class="card">
-            <h3>Ultimate Team</h3>
-            <p>Create your dream squad.</p>
-        </div>
+                <a href="#modes" class="play-button">Play Now</a>
+            </div>
 
-        <div class="card">
-            <h3>Career Mode</h3>
-            <p>Manage your club or player.</p>
-        </div>
+            <div class="hero-image">
+                <img src="stadium.jpg" alt="Soccer stadium">
+            </div>
 
-        <div class="card">
-            <h3>Clubs</h3>
-            <p>Play online with friends.</p>
-        </div>
+        </section>
 
-        <div class="card">
-            <h3>Kick-Off</h3>
-            <p>Jump straight into a match.</p>
-        </div>
 
-    </div>
-</section>
+        <section id="modes" class="section">
 
-<section id="news">
-    <h2>Latest News</h2>
+            <div class="section-heading">
+                <p class="eyebrow">CHOOSE YOUR CHALLENGE</p>
 
-    <ul>
-        <li>🔥 Team of the Week Released</li>
-        <li>🎯 New Objectives Available</li>
-        <li>⚽ Weekend League Starts Friday</li>
-    </ul>
-</section>
+                <h2>Game Modes</h2>
 
-<section id="players">
-    <h2>Featured Players</h2>
+                <p>
+                    Select a mode based on how you want to compete.
+                </p>
+            </div>
 
-    <div class="cards">
+            <div class="card-grid">
 
-        <div class="card">
-            <h3>Jude Bellingham</h3>
-        </div>
+                <article class="mode-card">
+                    <h3>Rivals</h3>
 
-        <div class="card">
-            <h3>Kylian Mbappé</h3>
-        </div>
+                    <p>
+                        Compete online against other players and climb
+                        through the divisions.
+                    </p>
 
-        <div class="card">
-            <h3>Vinícius Jr.</h3>
-        </div>
+                    <a href="#how-to-play">Learn More</a>
+                </article>
 
-    </div>
-</section>
 
-<footer>
-    <p>© 2026 EA FC 26 Ultimate Team Hub</p>
-</footer>
+                <article class="mode-card">
+                    <h3>Champions</h3>
 
-<script src="script.js"></script>
+                    <p>
+                        Test your strongest squad against competitive
+                        opponents and earn rewards.
+                    </p>
+
+                    <a href="#how-to-play">Learn More</a>
+                </article>
+
+
+                <article class="mode-card">
+                    <h3>Squad Battles</h3>
+
+                    <p>
+                        Play against computer-controlled squads and improve
+                        your team at your own pace.
+                    </p>
+
+                    <a href="#how-to-play">Learn More</a>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <section id="players" class="section players-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">BUILD YOUR SQUAD</p>
+
+                <h2>Featured Players</h2>
+
+                <p>
+                    Balance attacking, midfield, and defensive talent
+                    when creating your squad.
+                </p>
+            </div>
+
+
+            <div class="player-grid">
+
+                <article class="player-card">
+                    <div class="rating">91</div>
+
+                    <h3>Forward</h3>
+
+                    <p>
+                        Fast, creative, and dangerous near goal.
+                    </p>
+                </article>
+
+
+                <article class="player-card">
+                    <div class="rating">89</div>
+
+                    <h3>Midfielder</h3>
+
+                    <p>
+                        Controls possession and creates opportunities.
+                    </p>
+                </article>
+
+
+                <article class="player-card">
+                    <div class="rating">90</div>
+
+                    <h3>Defender</h3>
+
+                    <p>
+                        Strong positioning and reliable defensive ability.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <section id="how-to-play" class="section how-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">GET STARTED</p>
+
+                <h2>How to Play</h2>
+            </div>
+
+
+            <ol class="steps">
+
+                <li>
+                    <strong>Build your squad.</strong>
+                    Choose players that fit your preferred formation and style.
+                </li>
+
+                <li>
+                    <strong>Select a mode.</strong>
+                    Pick Rivals, Champions, or Squad Battles.
+                </li>
+
+                <li>
+                    <strong>Compete.</strong>
+                    Play matches and improve your results.
+                </li>
+
+                <li>
+                    <strong>Upgrade your team.</strong>
+                    Use rewards to continue building a stronger squad.
+                </li>
+
+            </ol>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>Ultimate Team Hub — Student Interface Project</p>
+
+        <p>
+            Inspired by soccer video game menu interfaces.
+        </p>
+    </footer>
 
 </body>
 </html>
+
